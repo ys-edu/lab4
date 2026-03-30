@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <%- include('partials/head.ejs') %>
+    <body>
+        <%- include('partials/body_h1.ejs') %>
+        <%- include('partials/nav.ejs') %>
+        <h2>
+            <span class="border bg-gradient rounded p-3" style="background-color:light-dark(lightblue, darkblue);">NASA Picture of the Day</span>
+        </h2>
+        <div class="card mx-5 bg-dark text-white">
+            <div class="p-3">
+                <img src="<%= nasaImg %>" width=500>
+            </div>
+            <div class="p-3">
+                <%= nasaExplanation %>
+            </div>
+        </div>
+    </body>
+    <%- include('partials/footer.ejs') %>
+</html>

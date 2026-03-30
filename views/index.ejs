@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <%- include('partials/head.ejs') %>
+    <body>
+        <%- include('partials/body_h1.ejs') %>
+        <style>
+            body {
+                background-image: url("<%= image %>");
+                background-size: cover;
+            }
+        </style>
+        <%- include('partials/nav.ejs') %>
+        <img src="/img/solar_system.jpg" alt="solar system" width="500">
+    </body>
+    <%- include('partials/footer.ejs') %>
+</html>
